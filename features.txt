@@ -1,0 +1,5 @@
+home page (Date, Country, Weather type emoji / Celcius or Faragheite)
+[1] - System info
+[2] - 
+
+back to menu [0]
